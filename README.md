@@ -1,4 +1,4 @@
-# Graduation Project
+# Ride-Hailing Pickup Point Recommendation Based on Dynamic Pricing and Privacy Protection 
 
 本项目是一个基于时空特征与图神经网络的上车点需求预测与推荐系统。项目主要包含数据处理、锚点构建、时序预测模型训练、推荐结果生成、推荐效果评估以及 Streamlit 可视化 Demo。
 
@@ -116,8 +116,6 @@ streamlit run demo_app.py
 - `evaluation_results/*.csv`
 - `figures_new_pipelines_test/tables/*.csv`
 
-如果你的 CSV 文件包含隐私信息、真实 GPS 数据或受版权限制的数据，请不要上传到公开仓库。
-
 ## Main Files
 
 - `run_data_pipeline.py`: 一键运行数据处理流程。
@@ -129,6 +127,12 @@ streamlit run demo_app.py
 - `evaluate_recommendation.py`: 推荐结果评估。
 - `demo_app.py`: Streamlit 可视化 Demo。
 
-## Notes
+## 项目声明
+项目名称： 基于动态价格与隐私保护的网约车上车点推荐
+项目作者： Chen Shulin
+作者单位： 暨南大学网络空间安全专业
+开发语言： Python
+核心框架： PyTorch、Streamlit、Pandas、NumPy、Scikit-learn
+核心技术： 多源交通数据清洗、北京四环区域网格划分、DBSCAN 上车锚点识别、锚点时序特征构建、图神经网络、需求预测、供需状态预测、Top-K 上车点推荐、k-匿名隐私保护
 
-项目文件夹当前名称为 `GraduactionProject`。如果用于 GitHub 展示或毕业设计提交，建议仓库名使用更标准的拼写，例如 `GraduationProject`。
+
