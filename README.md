@@ -129,10 +129,15 @@ streamlit run demo_app.py
 
 ## 项目声明
 项目名称： 基于动态价格与隐私保护的网约车上车点推荐
+
 项目作者： Chen Shulin
+
 作者单位： 暨南大学网络空间安全专业
+
 开发语言： Python
+
 核心框架： PyTorch、Streamlit、Pandas、NumPy、Scikit-learn
+
 核心技术： 多源交通数据清洗、北京四环区域网格划分、DBSCAN 上车锚点识别、锚点时序特征构建、图神经网络、需求预测、供需状态预测、Top-K 上车点推荐、k-匿名隐私保护
 
 
