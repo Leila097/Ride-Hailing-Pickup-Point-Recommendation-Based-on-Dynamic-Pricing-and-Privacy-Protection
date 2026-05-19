@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+geopandas
+shapely
+openpyxl
+torch
+streamlit
+altair
